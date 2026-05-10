@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Edit Customer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Edit Customer</h1>
+  </header>
+
+  <div class="container">
+    <input type="number" id="customerId" placeholder="Enter Customer ID" />
+    <button onclick="loadCustomer()">Load Customer</button>
+
+    <div id="editForm" style="display:none;">
+      <input type="text" id="name" placeholder="Customer Name" />
+      <input type="email" id="email" placeholder="Email Address" />
+      <input type="text" id="address" placeholder="Address" />
+      <input type="number" id="units" placeholder="Units Consumed" />
+      <button onclick="updateCustomer()">Update Customer</button>
+    </div>
+
+    <a href="index.html"><button class="secondary-btn">Back</button></a>
+  </div>
+
+  <script src="script/edit-customer.js"></script>
+</body>
+</html>
